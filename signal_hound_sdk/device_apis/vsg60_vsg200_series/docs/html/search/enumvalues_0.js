@@ -1,0 +1,22 @@
+var searchData=
+[
+  ['vsgalreadyflushed_0',['vsgAlreadyFlushed',['../vsg__api_8h.html#a36ee7f829a2d1178df0d58ba9b23f276a0aa5f08f7e87bab8829c012bb92e87cd',1,'vsg_api.h']]],
+  ['vsgdevicenotfounderr_1',['vsgDeviceNotFoundErr',['../vsg__api_8h.html#a36ee7f829a2d1178df0d58ba9b23f276a07b7c1abe1f69caa5f9323dae3341d56',1,'vsg_api.h']]],
+  ['vsgdevicetype200_2',['VsgDeviceType200',['../vsg__api_8h.html#a7481278b59e860ae3f7797f5e1f86f18a182152001fa64cf22add4401028c0737',1,'vsg_api.h']]],
+  ['vsgdevicetype60_3',['VsgDeviceType60',['../vsg__api_8h.html#a7481278b59e860ae3f7797f5e1f86f18aa678924386c99e840621093d9658d5f3',1,'vsg_api.h']]],
+  ['vsgfalse_4',['vsgFalse',['../vsg__api_8h.html#a1e701823e7edab63b56294a6c7eb79f9ad953730d01512b979fcb43e416475768',1,'vsg_api.h']]],
+  ['vsgimbalancecorrectionmodefull_5',['VsgImbalanceCorrectionModeFull',['../vsg__api_8h.html#a91a16b3dbae146725dc7bcc6cb4b94cda03443ae775b08c16b074eec445c4f532',1,'vsg_api.h']]],
+  ['vsgimbalancecorrectionmodepartial_6',['VsgImbalanceCorrectionModePartial',['../vsg__api_8h.html#a91a16b3dbae146725dc7bcc6cb4b94cda909eb330da62bf8f143ef48d923af777',1,'vsg_api.h']]],
+  ['vsginvalidcaldata_7',['vsgInvalidCalData',['../vsg__api_8h.html#a36ee7f829a2d1178df0d58ba9b23f276a5de0a5c29e4b7ecd932e63d994089290',1,'vsg_api.h']]],
+  ['vsginvaliddeviceerr_8',['vsgInvalidDeviceErr',['../vsg__api_8h.html#a36ee7f829a2d1178df0d58ba9b23f276aa44e38624b877a96448e8d786a1c9462',1,'vsg_api.h']]],
+  ['vsginvalidparametererr_9',['vsgInvalidParameterErr',['../vsg__api_8h.html#a36ee7f829a2d1178df0d58ba9b23f276ad6e175982ac40c37af11d86f9c2c720a',1,'vsg_api.h']]],
+  ['vsgnoerror_10',['vsgNoError',['../vsg__api_8h.html#a36ee7f829a2d1178df0d58ba9b23f276ac3a1368c2522967c3b379f6609a8170c',1,'vsg_api.h']]],
+  ['vsgnullptrerr_11',['vsgNullPtrErr',['../vsg__api_8h.html#a36ee7f829a2d1178df0d58ba9b23f276ab837ee7d0daa9c737e2fd19c03ef5a5a',1,'vsg_api.h']]],
+  ['vsgsettingclamped_12',['vsgSettingClamped',['../vsg__api_8h.html#a36ee7f829a2d1178df0d58ba9b23f276a2168a6775f1cebed06cfed0faf2c062b',1,'vsg_api.h']]],
+  ['vsgtimebasestateexternal_13',['vsgTimebaseStateExternal',['../vsg__api_8h.html#aff4342d626d59daa4fbddfec0f02bbaea0b33538fa6f226d08c3f2a8c8c793a4e',1,'vsg_api.h']]],
+  ['vsgtimebasestateinternal_14',['vsgTimebaseStateInternal',['../vsg__api_8h.html#aff4342d626d59daa4fbddfec0f02bbaead1b71dc0b10c3c822558ee46b48a8a4e',1,'vsg_api.h']]],
+  ['vsgtrue_15',['vsgTrue',['../vsg__api_8h.html#a1e701823e7edab63b56294a6c7eb79f9a7fc87f3c91e2993cb78697a8e6a7843c',1,'vsg_api.h']]],
+  ['vsgusbxfererr_16',['vsgUsbXferErr',['../vsg__api_8h.html#a36ee7f829a2d1178df0d58ba9b23f276aa7a52404817fbd0fb62610689eecd589',1,'vsg_api.h']]],
+  ['vsgwaveformalreadyactiveerr_17',['vsgWaveformAlreadyActiveErr',['../vsg__api_8h.html#a36ee7f829a2d1178df0d58ba9b23f276a60ab507f08c2502b7c122985ed502056',1,'vsg_api.h']]],
+  ['vsgwaveformnotactiveerr_18',['vsgWaveformNotActiveErr',['../vsg__api_8h.html#a36ee7f829a2d1178df0d58ba9b23f276a9577d6b2b4d22b3b8040c7fba84a667e',1,'vsg_api.h']]]
+];

@@ -1,0 +1,1 @@
+The VS2012 build files are archived at version 2.3.7 and are no longer updated.
