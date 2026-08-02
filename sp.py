@@ -98,6 +98,51 @@ class sp:
               f"{sample_rate/1e6}MHz and bandwidth: {bandwidth}Hz and data type: {data_type} and reference level: {ref_level}dB")
         print(f"Saved IQ data to file: {save_file}")
             
+    def stream_iq(self, duration: float = None,
+                  center_frequency: int = None,
+                  sample_rate: float = None,
+                  bandwidth: float = None,
+                  data_type: SpDataType = None,
+                  iq_buf_size: int = None,
+                  ref_level: float = None):
+        if self.handle is None:
+            raise RuntimeError("Device handle is not initialized")
+
+        if center_frequency is None:
+            center_frequency = self.center_frequency
+        if sample_rate is None:
+            sample_rate = self.sample_rate
+        if bandwidth is None:
+            bandwidth = self.bandwidth
+        if data_type is None:
+            data_type = self.data_type
+        if ref_level is None:
+            ref_level = self.ref_level
+        if iq_buf_size is None:
+            iq_buf_size = self.iq_buf_size
+
+        self.set_ref_level(ref_level)
+        self.set_iq_data_type(data_type)
+        self.set_iq_center_frequency(center_frequency)
+        self.set_iq_sample_rate(sample_rate)
+        self.set_iq_bandwidth(bandwidth)
+        self.set_mode(SpMode.spModeIQStreaming)
+        sp_set_IQ_software_filter(self.handle, False)
+
+        print(f"Streaming IQ data at center frequency: {center_frequency}Hz with sample rate: "
+              f"{sample_rate/1e6}MHz and bandwidth: {bandwidth}Hz and data type: {data_type} and reference level: {ref_level}dB")
+
+        def generator():
+            if duration is None:
+                while True:
+                    yield sp_get_IQ(self.handle, iq_buf_size, 0, False)["iq_buf"]
+            else:
+                num_captures = int(duration * sample_rate / iq_buf_size)
+                for _ in range(num_captures):
+                    yield sp_get_IQ(self.handle, iq_buf_size, 0, False)["iq_buf"]
+
+        return generator()
+
     def set_mode(self, mode: SpMode):
         if self.handle is None:
             raise RuntimeError("Device handle is not initialized")
